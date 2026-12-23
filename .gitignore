@@ -1,0 +1,27 @@
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local databases
+*.db
+*.sqlite3
+
+# Frontend dependencies
+node_modules/
+.next/
+dist/
+
+# IDE and OS files
+.DS_Store
+.idea/
+.vscode/
